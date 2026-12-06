@@ -1,0 +1,931 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free Online Passport Photo Resizer, Image Compressor & Converter | PhotoFit</title>
+
+    <meta name="description" content="Discover free online tools for passport photo resizing, visa photo preparation, exact KB image compression, background removal, JPG conversion and digital document preparation with PhotoFit.">
+
+    <meta name="keywords" content="online passport photo resizer, free image compressor, compress image to 50KB, visa photo maker, JPG converter, HEIC to JPG, signature resizer, 4x6 photo sheet">
+
+    <meta name="author" content="PhotoFit">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#080e20">
+
+    <!-- Preferred original PhotoFit website -->
+    <link rel="canonical" href="https://photofit.ghortech.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Free Online Passport Photo Resizer and Image Tools | PhotoFit">
+    <meta property="og:description" content="Resize passport photos, compress images, convert image formats and prepare digital documents with PhotoFit.">
+    <meta property="og:url" content="https://photofit.ghortech.com/">
+    <meta property="og:site_name" content="PhotoFit">
+
+    <style>
+        :root {
+            --bg: #080e20;
+            --surface: #101a2e;
+            --surface2: #19263a;
+            --border: #29374d;
+            --primary: #2563eb;
+            --accent: #60a5fa;
+            --text: #e8eef8;
+            --muted: #a4b1c5;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.8;
+            min-width: 320px;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #93c5fd;
+            text-decoration: underline;
+        }
+
+        .container {
+            width: min(1100px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+        /* HEADER */
+
+        header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .brand {
+            font-size: 25px;
+            font-weight: 800;
+            color: white;
+            letter-spacing: -1px;
+        }
+
+        .brand span {
+            color: #38bdf8;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* BUTTONS */
+
+        .button {
+            display: inline-block;
+            padding: 13px 23px;
+            background: var(--primary);
+            color: white;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            transition: background .2s;
+        }
+
+        .button:hover {
+            background: #1d4ed8;
+            color: white;
+            text-decoration: none;
+        }
+
+        .button-secondary {
+            background: var(--surface2);
+            border: 1px solid var(--border);
+        }
+
+        .button-secondary:hover {
+            background: #263b57;
+        }
+
+        /* HERO */
+
+        .hero {
+            padding: 65px 0 45px;
+        }
+
+        .hero-label {
+            display: inline-block;
+            background: #172d53;
+            color: #93c5fd;
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            max-width: 950px;
+            color: white;
+            font-size: clamp(32px, 4vw, 46px);
+            line-height: 1.3;
+            letter-spacing: -1px;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            max-width: 850px;
+            color: var(--muted);
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+            margin-bottom: 25px;
+        }
+
+        .preset-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin: 22px 0 30px;
+        }
+
+        .tag {
+            background: #202e43;
+            border: 1px solid #34465f;
+            color: #cbd5e1;
+            padding: 7px 12px;
+            border-radius: 7px;
+            font-size: 12px;
+        }
+
+        /* PREVIEW */
+
+        .preview {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px;
+            margin-top: 30px;
+        }
+
+        .preview-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .preview-title {
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .preset {
+            background: #202e43;
+            border: 1px solid #34465f;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+
+        .upload-preview {
+            min-height: 280px;
+            background: #0b1224;
+            border: 2px dashed #3a4a61;
+            border-radius: 12px;
+            margin-top: 20px;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .upload-icon {
+            width: 55px;
+            height: 55px;
+            display: grid;
+            place-items: center;
+            background: #172e66;
+            border-radius: 13px;
+            font-size: 27px;
+            margin-bottom: 17px;
+        }
+
+        .upload-preview h3 {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .upload-preview p {
+            max-width: 550px;
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .output-info {
+            color: #91a4bd;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+
+        /* ARTICLE */
+
+        .article {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 48px 55px;
+            margin: 35px auto 55px;
+        }
+
+        .article p {
+            color: #bdc9da;
+            font-size: 16px;
+            line-height: 1.9;
+            margin-bottom: 20px;
+        }
+
+        .article h2 {
+            color: white;
+            font-size: 26px;
+            line-height: 1.4;
+            margin-top: 42px;
+            margin-bottom: 18px;
+        }
+
+        .article h3 {
+            color: #93c5fd;
+            font-size: 19px;
+            margin: 25px 0 12px;
+        }
+
+        .article ul,
+        .article ol {
+            padding-left: 27px;
+            margin: 18px 0 25px;
+        }
+
+        .article li {
+            color: #bdc9da;
+            font-size: 15px;
+            line-height: 1.85;
+            margin-bottom: 10px;
+        }
+
+        .article a:not(.button) {
+            color: #60a5fa;
+            font-weight: 700;
+        }
+
+        /* FEATURE CARDS */
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin: 28px 0;
+        }
+
+        .feature-card {
+            background: #142137;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 23px;
+        }
+
+        .feature-card h3 {
+            margin-top: 0;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        /* HIGHLIGHT */
+
+        .highlight {
+            background: #142746;
+            border-left: 4px solid var(--primary);
+            border-radius: 9px;
+            padding: 22px 25px;
+            margin: 30px 0;
+        }
+
+        .highlight p {
+            margin-bottom: 0;
+        }
+
+        /* CTA */
+
+        .final-cta {
+            background: linear-gradient(135deg, #142e5b, #10213d);
+            border: 1px solid #294a79;
+            border-radius: 14px;
+            padding: 42px 25px;
+            margin-top: 45px;
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 28px;
+            margin: 0 0 15px;
+        }
+
+        .final-cta p {
+            max-width: 750px;
+            margin: 0 auto 25px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 30px 20px;
+            text-align: center;
+            color: #8291a8;
+            font-size: 13px;
+        }
+
+        footer p {
+            margin-bottom: 7px;
+        }
+
+        /* TABLET */
+
+        @media (max-width: 768px) {
+            .container {
+                width: calc(100% - 32px);
+            }
+
+            .hero {
+                padding-top: 45px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .article {
+                padding: 32px 26px;
+            }
+
+            .article h2 {
+                font-size: 23px;
+            }
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 480px) {
+            .container {
+                width: calc(100% - 24px);
+            }
+
+            .navbar {
+                min-height: 65px;
+            }
+
+            .brand {
+                font-size: 22px;
+            }
+
+            .nav-link {
+                font-size: 12px;
+            }
+
+            .hero {
+                padding-top: 35px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .button {
+                text-align: center;
+            }
+
+            .preview {
+                padding: 14px;
+            }
+
+            .upload-preview {
+                padding: 30px 12px;
+            }
+
+            .article {
+                padding: 25px 18px;
+                margin: 25px auto 35px;
+            }
+
+            .article p {
+                font-size: 15px;
+            }
+
+            .article h2 {
+                font-size: 21px;
+                margin-top: 32px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .final-cta {
+                padding: 30px 18px;
+            }
+
+            .final-cta h2 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="https://photofit.ghortech.com/"
+           class="brand">
+            Photo<span>Fit</span>
+        </a>
+
+        <a href="https://photofit.ghortech.com/"
+           class="nav-link">
+            Visit Official Website →
+        </a>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="hero container">
+
+        <span class="hero-label">
+            SMARTER DIGITAL PHOTO PREPARATION
+        </span>
+
+        <h1>
+            Free Online Passport, Visa & Exam Photo Resizer – Compress, Convert and Edit Images
+        </h1>
+
+        <p class="hero-description">
+            Learn how to prepare application-ready photographs with
+            accurate dimensions, exact KB compression, clean backgrounds
+            and printable 4×6 photo sheets. Discover practical online
+            image tools for everyday photo and document preparation.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="https://photofit.ghortech.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="button">
+                Explore Free Photo Tools →
+            </a>
+
+            <a href="#image-guide"
+               class="button button-secondary">
+                Read the Complete Guide
+            </a>
+
+        </div>
+
+        <div class="preset-tags">
+            <span class="tag">35×45 mm</span>
+            <span class="tag">50 KB Compression</span>
+            <span class="tag">JPG to PDF</span>
+            <span class="tag">HEIC to JPG</span>
+            <span class="tag">UK Passport</span>
+            <span class="tag">DS-160</span>
+            <span class="tag">Signature Resize</span>
+            <span class="tag">4×6 Photo Sheet</span>
+        </div>
+
+        <div class="preview">
+
+            <div class="preview-top">
+                <span class="preview-title">
+                    Digital Photo Preparation
+                </span>
+
+                <span class="preset">
+                    Example: US Passport Photo – 600×600 px
+                </span>
+            </div>
+
+            <div class="upload-preview">
+
+                <div class="upload-icon">⇧</div>
+
+                <h3>Prepare Your Passport or Visa Photograph</h3>
+
+                <p>
+                    Explore image resizing, compression, background
+                    editing and conversion tools for digital applications.
+                </p>
+
+                <a href="https://photofit.ghortech.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="button">
+                    Open PhotoFit Tools →
+                </a>
+
+                <div class="output-info">
+                    Example US passport format: 600×600 px ·
+                    51×51 mm · Follow current official file-size requirements.
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ARTICLE -->
+
+    <article class="article container" id="image-guide">
+
+        <p>
+            Digital photographs are essential for passport applications,
+            visa processing, educational admissions, job applications
+            and online registration systems. Preparing an image that
+            satisfies a particular platform's technical requirements
+            can be challenging because different organizations specify
+            different dimensions, formats, background colors and file
+            size limits.
+        </p>
+
+        <p>
+            A photograph that looks clear on a smartphone may still be
+            rejected by an application portal because its dimensions
+            or file size do not match the requested specifications.
+            Understanding image optimization techniques can help users
+            prepare suitable digital photographs without complicated
+            editing software.
+        </p>
+
+        <h2>1. Online Passport and Visa Photo Resizing</h2>
+
+        <p>
+            Passport and visa photographs require more attention than
+            ordinary social media pictures. Depending on the destination
+            country and application type, applicants may need specific
+            measurements, appropriate head positioning, balanced lighting
+            and a plain background.
+        </p>
+
+        <p>
+            For example, US passport photographs generally require a
+            square 2×2-inch format, while UK passport photographs use
+            different digital image requirements. Other countries also
+            have their own photographic standards. Selecting the correct
+            country or document preset before editing is therefore important.
+        </p>
+
+        <p>
+            A dedicated
+            <a href="https://photofit.ghortech.com/"
+               target="_blank"
+               rel="noopener noreferrer">online passport photo resizer</a>
+            can simplify the preparation process by providing relevant
+            dimensions and image adjustment options in one place.
+        </p>
+
+        <h2>2. Compress Images to Exact KB Requirements</h2>
+
+        <p>
+            Many websites limit the size of uploaded photographs and
+            documents. Applicants may encounter restrictions such as
+            20 KB, 50 KB, 100 KB, 200 KB or 240 KB. An image exceeding
+            the specified limit may fail to upload even when its
+            dimensions are correct.
+        </p>
+
+        <p>
+            Image compression reduces the amount of data required to
+            store a photograph. However, excessive compression can
+            introduce blur and visible artifacts. A better approach
+            is to balance compression quality with the required
+            dimensions and file-size target.
+        </p>
+
+        <h3>Practical Steps for Image Compression</h3>
+
+        <ol>
+            <li>Start with a clear original photograph.</li>
+            <li>Crop the image to the required aspect ratio.</li>
+            <li>Set the appropriate output dimensions.</li>
+            <li>Adjust compression quality to meet the target KB limit.</li>
+            <li>Preview the final image before submitting it.</li>
+        </ol>
+
+        <p>
+            A reliable
+            <a href="https://photofit.ghortech.com/"
+               target="_blank"
+               rel="noopener noreferrer">image compressor for exact KB limits</a>
+            makes this process easier for students, job applicants
+            and people completing online application forms.
+        </p>
+
+        <h2>3. Convert JPG, PNG, WebP and HEIC Images</h2>
+
+        <p>
+            Image format compatibility is another common problem when
+            submitting digital documents. JPEG is widely supported
+            for photographs, PNG is useful for transparent graphics,
+            WebP provides efficient web compression, and HEIC is
+            commonly generated by modern iPhones.
+        </p>
+
+        <p>
+            Some application portals accept JPG files but do not
+            support HEIC uploads. Converting a photograph into an
+            accepted format can solve this compatibility problem
+            without requiring advanced editing knowledge.
+        </p>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <h3>JPG and JPEG</h3>
+                <p>
+                    Suitable for digital photographs, application
+                    uploads and everyday image sharing.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>PNG</h3>
+                <p>
+                    Useful for screenshots, graphics and images
+                    that require transparency.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>WebP</h3>
+                <p>
+                    A modern image format designed for efficient
+                    web delivery and storage.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>HEIC</h3>
+                <p>
+                    Commonly used by Apple devices and sometimes
+                    requires conversion for wider compatibility.
+                </p>
+            </div>
+
+        </div>
+
+        <p>
+            Using an
+            <a href="https://photofit.ghortech.com/"
+               target="_blank"
+               rel="noopener noreferrer">online image format converter</a>
+            can help users prepare files in the format requested
+            by websites and application systems.
+        </p>
+
+        <h2>4. Background Removal for Professional Photographs</h2>
+
+        <p>
+            A clean photograph background improves the appearance
+            of application images and professional portraits.
+            Depending on official requirements, some passport and
+            visa applications specify a plain white or light-colored
+            background.
+        </p>
+
+        <p>
+            Background removal technology can separate a person from
+            surrounding objects and replace an unsuitable background.
+            Users should inspect the final image around hair,
+            shoulders and facial edges to ensure that the result
+            looks natural.
+        </p>
+
+        <p>
+            Automated background editing does not guarantee official
+            compliance. Lighting, facial expression, head positioning
+            and other biometric requirements must still follow the
+            relevant authority's instructions.
+        </p>
+
+        <h2>5. Create Printable 4×6 Passport Photo Sheets</h2>
+
+        <p>
+            Preparing multiple passport photographs for printing is
+            another common requirement. Instead of printing individual
+            images, users can arrange several correctly sized
+            photographs on a 4×6-inch photo sheet.
+        </p>
+
+        <p>
+            Print preparation requires attention to physical dimensions,
+            image resolution and spacing. A resolution of 300 DPI is
+            commonly used for high-quality photo printing. Original
+            image quality and printer capabilities also influence
+            the final result.
+        </p>
+
+        <h2>6. Convert Images into PDF Documents</h2>
+
+        <p>
+            Educational institutions, employers and online services
+            often request photographs and scanned documents in PDF
+            format. Converting JPG or PNG images into PDF files makes
+            it easier to organize documents and submit them through
+            compatible application systems.
+        </p>
+
+        <p>
+            Combining multiple images into a single PDF can also
+            reduce the inconvenience of uploading several individual
+            files. Before submitting a document, check its orientation,
+            image clarity and final file size.
+        </p>
+
+        <h2>7. Privacy-Friendly Browser-Based Image Processing</h2>
+
+        <p>
+            Passport photographs, signatures and identification
+            documents may contain sensitive personal information.
+            Users should therefore consider privacy when selecting
+            online image editing services.
+        </p>
+
+        <p>
+            Browser-based image processing can reduce unnecessary
+            file transfers by performing supported operations directly
+            on the user's device. Technologies such as HTML5 Canvas
+            and WebAssembly make it possible to process images locally
+            within a modern web browser.
+        </p>
+
+        <p>
+            Before using any online image tool, review its privacy
+            information and understand which features may require
+            external processing.
+        </p>
+
+        <h2>8. Choosing the Right Online Image Tools</h2>
+
+        <p>
+            The best image preparation workflow combines accuracy,
+            convenience and compatibility. Dedicated utilities can
+            help users address common photography and document
+            requirements without switching between multiple
+            unrelated applications.
+        </p>
+
+        <ul>
+            <li>Country-specific passport and visa photo presets.</li>
+            <li>Custom image dimensions and cropping controls.</li>
+            <li>Compression for specific KB requirements.</li>
+            <li>JPG, PNG, WebP and HEIC format conversion.</li>
+            <li>Background removal and replacement options.</li>
+            <li>Signature resizing and document preparation.</li>
+            <li>Image-to-PDF conversion and PDF merging.</li>
+            <li>Printable 4×6 photo sheet preparation.</li>
+            <li>Responsive functionality for mobile and desktop devices.</li>
+        </ul>
+
+        <div class="highlight">
+            <p>
+                <strong>Helpful tip:</strong> Always check the latest
+                photographic requirements published by the relevant
+                passport office, embassy or application authority.
+                Correct image dimensions alone do not guarantee that
+                an official photograph will be accepted.
+            </p>
+        </div>
+
+        <h2>Conclusion: Make Digital Photo Preparation Simpler</h2>
+
+        <p>
+            Preparing photographs for official applications does not
+            have to be complicated. Understanding image dimensions,
+            compression settings, file formats, background requirements
+            and document conversion can help users avoid common
+            upload problems.
+        </p>
+
+        <p>
+            Modern online image utilities make these tasks more
+            accessible by bringing essential editing and optimization
+            features together in a convenient workflow. Whether you
+            need a passport photograph, an image below a specific
+            KB limit, a signature resize or a printable photo sheet,
+            choosing the right tools can save time.
+        </p>
+
+        <!-- FINAL WEBSITE CTA -->
+
+        <section class="final-cta">
+
+            <h2>Discover PhotoFit – Your Online Image Toolkit</h2>
+
+            <p>
+                Explore online passport and visa photo resizing,
+                image compression, background editing, image
+                conversion, signature resizing, PDF tools and
+                printable photo sheets.
+            </p>
+
+            <a href="https://photofit.ghortech.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="button">
+                Visit PhotoFit – Explore Free Tools →
+            </a>
+
+        </section>
+
+    </article>
+
+</main>
+
+<footer>
+
+    <div class="container">
+
+        <p>
+            Digital Photography and Image Optimization Resource.
+        </p>
+
+        <p>
+            Explore more tools and resources at
+            <a href="https://photofit.ghortech.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                PhotoFit – Free Online Image Tools
+            </a>.
+        </p>
+
+        <p>
+            Always follow official document submission guidelines.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
